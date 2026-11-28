@@ -21,9 +21,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Samandar-Komilov/oberoon"
-Repository = "https://github.com/Samandar-Komilov/oberoon"
-Issues = "https://github.com/Samandar-Komilov/oberoon/issues"
+Homepage = "https://github.com/voidplabs/oberoon"
+Repository = "https://github.com/voidplabs/oberoon"
+Issues = "https://github.com/voidplabs/oberoon/issues"
 
 [dependency-groups]
 dev = [

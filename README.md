@@ -11,16 +11,16 @@
 
 <p align="center">
   <a href="https://pypi.org/project/oberoon/"><img src="https://img.shields.io/pypi/v/oberoon?color=blue&label=PyPI" alt="PyPI"></a>
-  <a href="https://github.com/Samandar-Komilov/oberoon/actions"><img src="https://img.shields.io/github/actions/workflow/status/Samandar-Komilov/oberoon/ci.yaml?label=CI" alt="CI"></a>
-  <a href="https://github.com/Samandar-Komilov/oberoon/blob/master/LICENSE"><img src="https://img.shields.io/github/license/Samandar-Komilov/oberoon?color=green" alt="License"></a>
+  <a href="https://github.com/voidplabs/oberoon/actions"><img src="https://img.shields.io/github/actions/workflow/status/voidplabs/oberoon/ci.yaml?label=CI" alt="CI"></a>
+  <a href="https://github.com/voidplabs/oberoon/blob/master/LICENSE"><img src="https://img.shields.io/github/license/voidplabs/oberoon?color=green" alt="License"></a>
   <img src="https://img.shields.io/badge/python-3.12%2B-blue" alt="Python 3.12+">
   <img src="https://img.shields.io/badge/purpose-learning-green" alt="Purpose: Learning">
-  <a href="https://github.com/Samandar-Komilov/oberoon"><img src="https://img.shields.io/github/stars/Samandar-Komilov/oberoon?style=social" alt="GitHub Stars"></a>
+  <a href="https://github.com/voidplabs/oberoon"><img src="https://img.shields.io/github/stars/voidplabs/oberoon?style=social" alt="GitHub Stars"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Samandar-Komilov/oberoon">Source Code</a> &middot;
-  <a href="https://github.com/Samandar-Komilov/oberoon/blob/master/CHANGELOG.md">Changelog</a> &middot;
+  <a href="https://github.com/voidplabs/oberoon">Source Code</a> &middot;
+  <a href="https://github.com/voidplabs/oberoon/blob/master/CHANGELOG.md">Changelog</a> &middot;
   <a href="https://pypi.org/project/oberoon/">PyPI</a>
 </p>
 
@@ -226,7 +226,7 @@ app.include_router(api)
 ## Development
 
 ```bash
-git clone https://github.com/Samandar-Komilov/oberoon.git
+git clone https://github.com/voidplabs/oberoon.git
 cd oberoon
 pip install -e ".[dev]"
 pytest tests/
